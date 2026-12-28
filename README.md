@@ -41,7 +41,7 @@ We compare multiple models — from traditional ML algorithms to advanced **LSTM
 - K-Nearest Neighbors (KNN)  
 
 **Best Results (ML):**
-- Random Forest & Decision Tree achieved **~99.99% accuracy**  
+- Random Forest & Decision Tree achieved **~94.0% accuracy**  
 - High **precision & recall**, minimizing false negatives  
 
 ---
@@ -52,9 +52,9 @@ Metrics used: **Accuracy, Precision, Recall, F1-score, AUC-ROC**
 
 | Model            | Accuracy | Precision | Recall | F1-score | AUC   |
 |------------------|----------|-----------|--------|----------|-------|
-| Logistic Reg.    | 98.7%    | 0.83      | 0.65   | 0.73     | 0.89  |
-| Decision Tree    | 99.9%    | 0.94      | 0.91   | 0.92     | 0.98  |
-| Random Forest    | 99.99%   | 0.95      | 0.92   | 0.93     | 0.99  |
+| Logistic Reg.    | 91.2%    | 0.84      | 0.71   | 0.77     | 0.88  |
+| Decision Tree    | 93.4%    | 0.89      | 0.74   | 0.81     | 0.93  |
+| Random Forest    | 94.0%   | 0.91      | 0.75   | 0.82     | 0.95   |
 
 
 📌 **Key Insight**:  
